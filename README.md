@@ -24,11 +24,11 @@ The applied question is whether a disputed parcel east of the canal (the Vacant 
   <br><em>Conceptual site model: the AFFF plume runs from the Burn Building through Burn Storage to the canal.</em>
 </p>
 
-## Interactive 3D plume
+## 3D plume video tour
 
 <p align="center">
-  <a href="https://mikedereviankin.github.io/whose-pfas/"><img src="figures/whose-pfas-tour.gif" width="85%" alt="Video tour of the 3D PFAS plume"></a>
-  <br><em>Explore the plume in 3D: PFOS and PFBA contours, the plume body by depth, sample locations, flow paths and the fingerprint UMAP, with sliders for groundwater velocity and retardation. <a href="https://mikedereviankin.github.io/whose-pfas/">Open the interactive dashboard</a> (or download <a href="docs/index.html"><code>docs/index.html</code></a> and open it in a browser). The full-resolution <a href="docs/img/whose-pfas-tour.mp4">video tour</a> (35 s) is also included.</em>
+  <a href="docs/img/whose-pfas-tour.mp4"><img src="figures/whose-pfas-tour.gif" width="85%" alt="Video tour of the 3D PFAS plume"></a>
+  <br><em>A 35-second tour of the plume in 3D: PFBA spreads furthest from the source, PFOS lags behind, and the combined plume moves toward the canal. Click for the <a href="docs/img/whose-pfas-tour.mp4">full-resolution video</a>.</em>
 </p>
 
 ## Key findings
@@ -100,7 +100,7 @@ whose-pfas/
 ├── data/                     # input data (see data/README.md)
 ├── results/                  # CSV outputs, key_numbers.json, run_log.txt, sessionInfo.txt
 ├── figures/                  # PNG figures (light theme); figures/dark for slides
-└── docs/                     # interactive 3D plume dashboard (index.html) and video tour
+└── docs/                     # 3D plume video tour
 ```
 
 ## Reproduce
