@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Whose PFAS? A comparison of dimensionality reduction and a convolutional neural network for PFAS source attribution at an AFFF fire-training site"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+authors:
+  - family-names: Dereviankin
+    given-names: Mike
+    affiliation: "McMaster University"
+keywords:
+  - PFAS
+  - AFFF
+  - source attribution
+  - environmental forensics
+  - UMAP
+  - convolutional neural network
+  - R

@@ -1,0 +1,8 @@
+"Area","CNN-A (8 filters, width 3)","CNN-B (16 filters, width 5)","CNN-C (two layers, 16 + 16, width 3)"
+"Burn Building",0.919354838709677,0.935483870967742,0.919354838709677
+"Downgradient - BB",1,1,1
+"Burn Storage",1,1,1
+"Canal - Upgradient",0,0,0
+"Upgradient Industry",0,0,0
+"Retention Pond",0.0740740740740741,0.185185185185185,0.259259259259259
+"Upgradient - BB",0,0,0

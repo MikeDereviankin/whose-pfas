@@ -1,0 +1,29 @@
+[09:34:18] 328 samples, 43 analytes
+[09:34:18] CNN gradient check, worst relative error: 0.0046
+[09:34:18] imputing non-detects with MICE
+[09:34:35] non-detects 46.9%; imputed values are a median 0.003% of each sample's total
+[09:34:36] comparing normalization transforms with Shapiro-Wilk
+[09:34:36] most normal: Centred log-ratio (median W 0.915)
+[09:34:37] PCA
+[09:34:37] presentation UMAP (3-D, square-root percent, 15 neighbours)
+[09:34:37] UMAP sensitivity grid on the presentation's input (square-root percent)
+[09:36:49] HCA distance x linkage search
+[09:36:50] best HCA: Canberra | average (cophenetic r 0.932)
+[09:36:50] Raiche non-graphical scree tests
+[09:36:50] end-members (optimal coordinates): 4; AF 1, PA 4, Kaiser 6
+[09:36:50] K-means with k = 4
+Registered S3 method overwritten by 'dendextend':
+  method     from 
+  rev.hclust vegan
+[09:36:55] fate and transport along the flow path
+[09:36:55] AFFF precursors (FtS + ECF) rho -0.82; Short-chain PFCA (C4-C7) rho 0.74; PFOS rho 0.51; FTCA/FTUCA rho 0.82
+[09:36:57] CNN cross-validation, expert labels
+[09:39:26]   repeat 1 done
+[09:41:42]   repeat 2 done
+[09:44:22]   repeat 3 done
+[09:44:22] naive labels: Burn Building as the only AFFF
+[09:45:44] final models on all labelled samples; predicting held-out samples
+[09:49:19] mixtures on the UMAP and in the CNN
+[09:49:19] Vacant Land
+[09:49:19] Vacant Land: 31 of 49 samples carry any detected AFFF marker (median share 0.08%)
+[09:49:20] finished in 15 min

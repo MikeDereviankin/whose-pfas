@@ -1,0 +1,3 @@
+"Area","CNN-A (8 filters, width 3)","CNN-B (16 filters, width 5)","CNN-C (two layers, 16 + 16, width 3)"
+"Downgradient - BB",0.928571428571429,0.785714285714286,1
+"Burn Storage",0.148936170212766,0.0212765957446809,0.148936170212766
