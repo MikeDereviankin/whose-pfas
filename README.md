@@ -99,7 +99,8 @@ whose-pfas/
 │   └── 08_site_and_design.R  # primer, study design, CNN diagram, site questions
 ├── data/                     # input data (see data/README.md)
 ├── results/                  # CSV outputs, key_numbers.json, run_log.txt, sessionInfo.txt
-└── figures/                  # PNG figures (light theme); figures/dark for slides
+├── figures/                  # PNG figures (light theme); figures/dark for slides
+└── docs/                     # interactive 3D plume dashboard (index.html) and video tour
 ```
 
 ## Reproduce
