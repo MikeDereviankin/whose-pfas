@@ -24,6 +24,13 @@ The applied question is whether a disputed parcel east of the canal (the Vacant 
   <br><em>Conceptual site model: the AFFF plume runs from the Burn Building through Burn Storage to the canal.</em>
 </p>
 
+## Interactive 3D plume
+
+<p align="center">
+  <a href="https://mikedereviankin.github.io/whose-pfas/"><img src="figures/Fig_plume_3d_interactive.jpg" width="85%" alt="Interactive 3D PFAS plume"></a>
+  <br><em>Explore the plume in 3D: PFOS and PFBA contours, the plume body by depth, sample locations, flow paths and the fingerprint UMAP, with sliders for groundwater velocity and retardation. <a href="https://mikedereviankin.github.io/whose-pfas/">Open the interactive dashboard</a> (or download <a href="docs/index.html"><code>docs/index.html</code></a> and open it in a browser). A <a href="docs/img/plume-tour.mp4">video tour</a> is also included.</em>
+</p>
+
 ## Key findings
 
 | | Finding |
