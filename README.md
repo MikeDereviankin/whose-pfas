@@ -127,7 +127,7 @@ Seeds are fixed, so a rerun reproduces every number in `results/key_numbers.json
 
 If you use this code, please cite it as described in [`CITATION.cff`](CITATION.cff):
 
-> Dereviankin, M. (2026). *Whose PFAS? A comparison of dimensionality reduction and a convolutional neural network for PFAS source attribution at an AFFF fire-training site* (Version 1.0) [Computer software]. McMaster University.
+> Dereviankin, M. (2026). *Whose PFAS? A comparison of dimensionality reduction and a convolutional neural network for PFAS source attribution at an AFFF fire-training site* (Version 1.0). McMaster University.
 
 ## License
 
